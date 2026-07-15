@@ -1,0 +1,2 @@
+# -HP_latelyNews_Scrayping
+コニカミノルタHPから最新のニュースを取得してくるプログラム
